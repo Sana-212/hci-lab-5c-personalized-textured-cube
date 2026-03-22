@@ -1,4 +1,4 @@
-import Cube from "./Cube";
+import Cube from "./components/Cube";
 
 function App(){
   return <Cube/>;
